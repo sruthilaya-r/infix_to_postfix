@@ -1,9 +1,9 @@
 
 ** we created infix to postfix simulation using stack operations like pop, push , Here we also created gui in c++ to simulation of stack **
-This is my CCC skills project and My name is Challa Koushik and Roll No AP24110012141.
+This is my CCC skills project and My name is Rajamandrapu Sruthi Laya, Roll No AP24110012135.
 MY Team Members are
-shaik aslimaan thaslimaan  - AP24110012131
-R.sruthi laya - AP24110012135
+Shaik aslimaan thaslimaan  - AP24110012131
+ Challa Koushik  - AP24110012141
 P.anuSathvika - AP24110012125
 
 
